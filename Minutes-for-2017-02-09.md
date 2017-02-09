@@ -1,6 +1,21 @@
 * Present: Andy, Ken, Les, Lyndon
 * Absent: Gala, Sarah
 
+## Actions
+
+* Create new trello board - Lyndon
+* Next Meeting - Monday Week
+* Renew YOW! Agreement
+* Renew NY Contract
+* Reach out to Andrew S for Keynote again?
+* SAME SAME - Refresh completed actions from last year
+* Venue - Andy to reach out to James H.
+
+## Potential new committee members
+
+* Bernie P
+* Andrew B
+
 ## Notes
 
 * Ny Contract
@@ -23,17 +38,5 @@
 * Compose themed events? - At least one! - Similar to YOW! nights
 * Javier - At PyCon in October
 
-## Potential new committee members
 
-* Bernie P
-* Andrew B
-
-## Actions
-
-* Create new trello board - Lyndon
-* Next Meeting - Monday Week
-* Renew YOW! Agreement
-* Renew NY Contract
-* Reach out to Andrew S for Keynote again?
-* SAME SAME - Refresh completed actions from last year
 
