@@ -1,6 +1,9 @@
-Present: Bernie, Les, Lyndon
+Latest Committee Meeting - Talk of LLC with L,L,&B~
 
-Absent: Andy, Sarah, Ken
+* Present: Bernie, Les, Lyndon
+* Absent: Andy, Sarah, Ken
+
+Next Meeting: Monday, 6th of March
 
 ## Actions
 
