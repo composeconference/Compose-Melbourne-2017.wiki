@@ -4,9 +4,9 @@
 
 ## Dates from 2016
 
-* CFP Launch Party - 19th May
-* CFP Opens - 19th May
-* CFP Closes - June 30th
-* Notify Presenters - July 15th
-* Conference Day 1: Presentations - Monday, 29-Aug-2016
-* Conference Day 2: Unconference - Tuesday, 30-Aug-2016
+* CFP Launch Party - 19th May, 2016
+* CFP Opens - 19th May, 2016
+* CFP Closes - June 30th, 2016
+* Notify Presenters - July 15th, 2016
+* Conference Day 1: Presentations - Monday, 29th Aug, 2016
+* Conference Day 2: Unconference - Tuesday, 30th Aug, 2016
