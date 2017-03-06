@@ -16,10 +16,7 @@ Next Meeting is on Thursday the 16th of March, 2017.
 
 * Check progress on critical tasks
 
-## Minutes
-
-Present: Sarah, Lyndon
-Absent: Les, Andy, Ken, Bernie
+## Notes
 
 * Set up next meeting next Thursday to help Ken come along
 * NY - Ryan working on update to last year's agreement
