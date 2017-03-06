@@ -2,7 +2,7 @@
 
 ## Compose :: Melbourne 2017 Committee
 
-* Lyndon Maydwell
+* Lyndon Maydwell (Chair)
 * Les Kitchen
 * Andy Kitchen
 * Sarah Lynch
@@ -11,4 +11,5 @@
 
 ## Advisory Board
 
+* Noon van der Silk (2016 Committee Chair)
 * Sean Seefried
