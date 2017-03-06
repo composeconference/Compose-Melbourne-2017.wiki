@@ -9,7 +9,7 @@ Next Meeting is on Thursday the 16th of March, 2017.
 
 * Andrew keen to give the keynote!
 * YOW! keen to manage funds again!
-* NY keen to let us use the brain again!
+* NY keen to let us use the brand again!
 * Still no progress on talking to James H about RMIT Venue!
 
 ## Agenda
