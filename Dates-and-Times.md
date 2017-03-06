@@ -2,7 +2,23 @@
 * May 18-19, 2017 - Compose :: Conference (New York)
 * TODO: RMIT Break
 * TODO: Other conference dates
-
+* CFP Launch
+* CFP Close
+* Review Period
+* Extension Period
+* Accept/Decline Final Date
+* Keynote Travel Confirmation
+* Ticket Sales
+* Sponsorship Cutoffs
+* Sponsorship Announce
+* New Banner
+* Swag cutoff
+* Website Possession Stuff
+* Materials Delivery
+* Catering Orders
+* Speakers Dinners
+* Party
+* Speakers Announcement
 
 ## Dates from 2016
 
