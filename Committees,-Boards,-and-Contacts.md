@@ -10,3 +10,5 @@
 * Ken Scambler
 
 ## Advisory Board
+
+* Sean Seefried <sean.seefried@gmail.com>
