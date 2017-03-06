@@ -5,7 +5,7 @@
 * Lyndon Maydwell
 * Les Kitchen
 * Andy Kitchen
-* Sarah Oakes
+* Sarah Lynch
 * Bernie Pope
 * Ken Scambler
 
