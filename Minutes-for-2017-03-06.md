@@ -1,5 +1,7 @@
-Present: Sarah, Lyndon
-Absent: Andy, Les, Bernie, Ken
+Minutes for Monday, 06/03/2017.
+
+* Present: Sarah, Lyndon
+* Absent: Andy, Les, Bernie, Ken
 
 Next Meeting is on Thursday the 16th of March, 2017.
 
