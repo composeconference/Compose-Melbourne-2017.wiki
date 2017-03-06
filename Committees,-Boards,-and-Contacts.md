@@ -11,4 +11,4 @@
 
 ## Advisory Board
 
-* Sean Seefried <sean.seefried@gmail.com>
+* Sean Seefried
