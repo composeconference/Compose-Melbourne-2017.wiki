@@ -13,3 +13,4 @@
 
 * Noon van der Silk (2016 Committee Chair)
 * Sean Seefried
+* Gala Camacho 
