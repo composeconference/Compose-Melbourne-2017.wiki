@@ -2,7 +2,6 @@ FYI: I just noticed that Bernie wasn't on the mailing list, so didn't receive th
 
 Next meeting is being set for Thursday at 5pm.
 
-Let me know if you can't make it!
 
 ## Attendance
 
