@@ -15,3 +15,4 @@
 * Sean Seefried
 * Gala Camacho 
 * Javier Candeira
+* Rory Hart
