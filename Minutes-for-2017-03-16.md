@@ -1,6 +1,6 @@
 FYI: I just noticed that Bernie wasn't on the mailing list, so didn't receive the latest minutes or meeting invites! My fault!
 
-Next meeting is being set for Thursday at 5pm.
+Next meeting is being set for Thursday 23/03/2017 at 5pm.
 
 
 ## Attendance
