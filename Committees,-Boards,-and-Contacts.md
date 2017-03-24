@@ -16,3 +16,4 @@
 * Gala Camacho 
 * Javier Candeira
 * Rory Hart
+* Richard Johnson
