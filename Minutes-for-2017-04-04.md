@@ -21,6 +21,7 @@ Next meeting is being set for Thursday 13/04/2017 at 5:30pm.
 * Ask Advisory Board about Org Structure - Lyndon
 * Remove Noon, Gala from Committee mailing-list, but make sure are on AB, etc. - Lyndon
 * Single Track this year - DECISION
+* Make sure Sarah can push to Github
 * Day Structure - DECISION
   - Keynote - Opening
   - Accessible Talks in the morning
