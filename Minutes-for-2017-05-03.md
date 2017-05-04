@@ -22,6 +22,7 @@ Next meeting is being set for Thursday 10/05/2017 at 5:30pm.
     - MHUG - Lyndon
     - MFUG - Lyndon
     - Clojure
+    - Scala - Ken
     - Other
 
 ## Actions
