@@ -16,6 +16,8 @@ Next meeting is being set for Thursday 10/05/2017 at 5:30pm.
     - MFUG Inc (Have to see what Logan thinks about this?)
 * Incorporation Activities
 * James H - Andy (Called and messaged Andy, no reply)
+* Asked Andy Gelme, Jono and Ryan Trinkle if they know a good accountant to talk to about structure
+    - No Response Yet
 * [CFP Party planned for 15th May @ 6pm @ Loop](https://www.eventbrite.com/e/compose-melbourne-2017-cfp-party-tickets-34185207877)
 * Party Prep in Progress
 * Promotion of CFParty
@@ -31,3 +33,4 @@ Next meeting is being set for Thursday 10/05/2017 at 5:30pm.
 * Send Notice to Meet re. NFP
 * Domain
 * Ask Kris if we can promote our CFParty at Bodil's talk Thursday
+* Find accountant to ask about structure
