@@ -16,6 +16,7 @@ Next meeting is being set for Thursday 10/05/2017 at 5:30pm.
     - MFUG Inc (Have to see what Logan thinks about this?)
 * Incorporation Activities
 * James H - Andy (Called and messaged Andy, no reply)
+* [CFP Party planned for 15th May @ 6pm @ Loop](https://www.eventbrite.com/e/compose-melbourne-2017-cfp-party-tickets-34185207877)
 * Party Prep in Progress
 * Promotion of CFParty
     - MHUG - Lyndon
