@@ -1,0 +1,31 @@
+Next meeting is being set for Thursday 10/05/2017 at 5:30pm.
+
+## Attendance
+
+* Present: Lyndon, Les
+* Absent: Andy, Ken, Sarah, Sharon, Bernie
+
+## Agenda
+
+* Pick a Name for the Org - Options Brainstormed
+    - MAFIA (Melbourne, Association for, Functionally, Incorporated, Activities) - Lol
+    - Conference Monad
+    - Iterate Inc
+    - Compose Melbourne Inc
+    - MHUG Inc (Who would the members be?)
+    - MFUG Inc (Have to see what Logan thinks about this?)
+* Incorporation Activities
+* James H - Andy (Called and messaged Andy, no reply)
+* Party Prep in Progress
+* Promotion of CFParty
+    - MHUG - Lyndon
+    - MFUG - Lyndon
+    - Clojure
+    - Other
+
+## Actions
+
+* Setup Conference EventBrite
+* Send Notice to Meet re. NFP
+* Domain
+* Ask Kris if we can promote our CFParty at Bodil's talk Thursday
