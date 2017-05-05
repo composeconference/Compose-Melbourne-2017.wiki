@@ -1,4 +1,4 @@
-Next meeting is being set for Thursday 10/05/2017 at 5:30pm.
+Next meeting is being set for Wednesday 10/05/2017 at 5:30pm.
 
 ## Attendance
 
