@@ -4,6 +4,7 @@ Let's fill this in!
 * Jan 30, 2017 - First Committee Meeting for Compose :: Melbourne 2017
 * May 18-19, 2017 - Compose :: Conference (New York)
 * Aug 28, 2017 - 1st Sep 2017 - RMIT Break
+* Aug 28, 29th August - Compose :: Melbourne!!!!!
 * Other conference dates
 * CFP Launch
 * CFP Close
