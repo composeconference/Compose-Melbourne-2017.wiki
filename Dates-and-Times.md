@@ -2,6 +2,9 @@
 
 * May 5, 2017 - Venue Confirmed!
 * Jan 30, 2017 - First Committee Meeting for Compose :: Melbourne 2017
+* May 15 - CFP Party
+* May 15 - CFP Launch 
+* May 15 - Opening Ticket Sales
 * May 18-19, 2017 - Compose :: Conference (New York)
 * 28 May - 4th June - Ken presenting the Goggles talk again at the Typelevel Summit Copenhagen
 * Aug 28, 2017 - 1st Sep 2017 - RMIT Break
