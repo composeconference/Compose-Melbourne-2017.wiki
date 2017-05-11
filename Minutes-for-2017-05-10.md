@@ -15,28 +15,28 @@ Next meeting is being set for Thursday 18/05/2017 at 5:30pm.
 * Brand agreement completed from Melbourne side - Waiting on Ryan from NY
 * Set up EventBrite - Lyndon
 * Speech for Party
- - Types of talks
- - Last year's success
- - New people
- - Welcome
- - CFP Details
- - Links - Web, EZ Chair, EventBrite
- - Quality Talks
- - Keynote
- - Venue
+    - Types of talks
+    - Last year's success
+    - New people
+    - Welcome
+    - CFP Details
+    - Links - Web, EZ Chair, EventBrite
+    - Quality Talks
+    - Keynote
+    - Venue
 * Party timeline
- - 5:30pm - Committee arrives
- - 6pm - Start
- - 6:30pm - Talk
- - 9pm - End
+    - 5:30pm - Committee arrives
+    - 6pm - Start
+    - 6:30pm - Talk
+    - 9pm - End
 * Sponsors
 * Incorporation
- - Announce - Lyndon - Done
- - Rules
- - Purpose
- - Consumer Affairs Vic
- - Name
- - 21 Days Notice
+    - Announce - Lyndon - Done
+    - Rules
+    - Purpose
+    - Consumer Affairs Vic
+    - Name
+    - 21 Days Notice
 * Get LambdaJam talks list
 * Party
 * https://github.com/composeconference/Compose-Melbourne-2017/wiki/Dates-and-Times
