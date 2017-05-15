@@ -2,16 +2,16 @@ https://www.eventbrite.com/e/compose-melbourne-2017-cfp-party-tickets-3418520787
 
 ## Publicity
 
-MFUG - https://www.meetup.com/Melbourne-Functional-User-Group-MFUG/events/239918960/
-MHUG - https://www.meetup.com/Melbourne-Haskell-Users-Group/events/239869761/
-Clojure - https://www.meetup.com/clj-melb/events/239860591/
-Compose Mailing lists
-Facebook Event - https://www.facebook.com/events/466006087077316/
-Last Year's eventbrite attendees - https://us13.admin.mailchimp.com/lists/members/?id=233109
-Scala - https://www.meetup.com/Melbourne-Scala-User-Group/events/239873051/
-Jimmy P - Sent
-PyLadies - TODO
-LUV - TODO
+    MFUG - https://www.meetup.com/Melbourne-Functional-User-Group-MFUG/events/239918960/
+    MHUG - https://www.meetup.com/Melbourne-Haskell-Users-Group/events/239869761/
+    Clojure - https://www.meetup.com/clj-melb/events/239860591/
+    Compose Mailing lists
+    Facebook Event - https://www.facebook.com/events/466006087077316/
+    Last Year's eventbrite attendees - https://us13.admin.mailchimp.com/lists/members/?id=233109
+    Scala - https://www.meetup.com/Melbourne-Scala-User-Group/events/239873051/
+    Jimmy P - Sent
+    PyLadies - TODO
+    LUV - TODO
 
 
 ## Blurb
