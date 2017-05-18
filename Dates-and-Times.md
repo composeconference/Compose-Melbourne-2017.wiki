@@ -7,12 +7,12 @@
 * May 15 - Opening Ticket Sales
 * May 18-19, 2017 - Compose :: Conference (New York)
 * 28 May - 4th June - Ken presenting the Goggles talk again at the Typelevel Summit Copenhagen
+* CFP Close - 30th June
 * Aug 28, 2017 - 1st Sep 2017 - RMIT Break
 * Aug 28, 29th August - Compose :: Melbourne!!!!!
 
 ## Unconfirmed Dates
 
-* CFP Close
 * Review Period
 * Extension Period
 * Accept/Decline Final Date
