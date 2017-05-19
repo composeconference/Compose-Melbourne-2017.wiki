@@ -14,8 +14,8 @@
 
 ## Actions
 
-Confirm conference dates with Andrew Sorenson - Sarah
-Review sponsorship prospects in light of last year - everyone (see email for details)
-Set up sponsors Trello board - Sharon
-Review last year's submissions, to find out what we felt was missing - Sharon/Les
-Reach out to previous sponsors, we need to start doing this. - Everyone
+* Confirm conference dates with Andrew Sorenson - Sarah
+* Review sponsorship prospects in light of last year - everyone (see email for details)
+* Set up sponsors Trello board - Sharon
+* Review last year's submissions, to find out what we felt was missing - Sharon/Les
+* Reach out to previous sponsors, we need to start doing this. - Everyone
