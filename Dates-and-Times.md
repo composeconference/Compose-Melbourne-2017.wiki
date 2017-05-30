@@ -10,6 +10,7 @@
 * CFP Close - 30th June
 * Aug 28, 2017 - 1st Sep 2017 - RMIT Break
 * Aug 28, 29th August - Compose :: Melbourne!!!!!
+* SAT2017, CP2017, ICLP 2017, Melbourne, Australia | August 28 to September 1, 2017, the 33rd International Conference on Logic Programming
 
 ## Unconfirmed Dates
 
