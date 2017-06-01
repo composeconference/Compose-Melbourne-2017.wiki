@@ -2,6 +2,8 @@
 
 ## Link to Trello
 
+<https://trello.com/b/8JrzK6JT/sponsors-2017>
+
 ## Email to Tim from SEEK:
 
 
