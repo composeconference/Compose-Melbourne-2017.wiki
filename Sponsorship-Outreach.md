@@ -1,0 +1,36 @@
+## Link to prospectus
+
+## Link to Trello
+
+## Email to Tim from SEEK:
+
+
+Hi Tim,
+
+
+This is Lyndon. Andrew just put me in touch with you since SEEK may be interested in getting involved in the "Compose Melbourne" conference.
+
+Compose Melbourne is a new conference that we're starting up in Melbourne - A sister conference of the New York based "Compose Conference"*. I'm on the Compose Melbourne committee* along with 5 others. I also run the Melbourne Haskell Meetup Group* (which is on tonight by the way!). We are also partnering with YOW! Conference in order to ensure that our book-keeping and insurance are in good shape.
+
+The conference is going to be focused around typed-functional-programming and applications of recent research and theory - very similar to the focus of Compose Conference in New York. We're aiming for lots of talks on the more hardcore aspects of functional-programming, but at the same time placing an emphasis on making this accessible and inclusive - making sure that content is able to be enjoyed by both newcomers as well as veterans and experts. We're also offering sponsored diversity tickets to ensure that financial concerns don't prevent interested members of our diverse community from attending.
+
+I've heard that SEEK has begun using Haskell in anger recently and is doing some interesting things in this space. As such, I've included SEEK on Compose-Melbourne's "potential sponsors" trello board. I've spoken with Andrew briefly about the prospect of SEEK being interested in joining our sponsors to help us put on a great event, and he seems to think that it's definitely a possibility.
+
+
+
+We're currently putting together a final sponsorship prospectus* (PDF attached), and will soon be holding a launch event to announce the CFP, venue, dates, etc.
+
+If this interests you, then let's have a chat - coffee, or Google-Hangouts, or even just exchange further email.
+
+Let me know what you think!
+
+
+Kind Regards,
+
+ - Lyndon
+
+
+* http://www.composeconference.org/
+* https://github.com/composeconference/Compose-Melbourne/wiki/Committee
+* http://www.meetup.com/Melbourne-Haskell-Users-Group/
+* https://github.com/composeconference/Compose-Melbourne/wiki/Sponsorship-Tiers
