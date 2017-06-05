@@ -56,17 +56,6 @@
 
 ---
 
-## Themed Sponsorship Options
-
-### Diversity sponsor - $15,000
-
- - Provides 20 free tickets to diverse members of the community on a scholarship basis
- - Pays for day-care services
- - Receives a special thank you at the conference opening
-
-
----
-
 ## Benefits Information
 
  - Banners must be provided by the Sponsor.
