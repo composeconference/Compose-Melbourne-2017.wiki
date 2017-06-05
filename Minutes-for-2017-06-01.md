@@ -9,7 +9,7 @@
 * Missing attendance from Andy and Bernie without them delegating proxy votes is a problem!!
 * Set up [sponsorship template](https://github.com/composeconference/Compose-Melbourne-2017/wiki/Sponsorship-Outreach)
 * Need to start publicising CFP!!
-* Need to start publicising sponsorship prospectus!!
+* Need to start publicising [sponsorship prospectus](https://github.com/composeconference/Compose-Melbourne/wiki/Sponsorship-Tiers)!!
 * Removing top tier sponsorship ($20K)
 
 ## Appeal to Committee
