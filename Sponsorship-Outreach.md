@@ -1,6 +1,6 @@
 ## Link to prospectus
 
-<https://github.com/composeconference/Compose-Melbourne/wiki/Sponsorship-Tiers>
+<https://github.com/composeconference/Compose-Melbourne-2017/wiki/Sponsorship-Tiers>
 
 ## Link to Trello
 
