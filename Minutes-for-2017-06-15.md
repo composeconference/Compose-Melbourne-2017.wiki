@@ -11,13 +11,13 @@ Other items included
 
 * CFP Promotion
 * Unconference
- - Write in?
- - Better organisation
- - Workshops
- - Slots -> Only pre-fill half
- - Committee member's talks
- - Lectorial rooms
- - Bring whiteboard or paper on day 1
+    - Write in?
+    - Better organisation
+    - Workshops
+    - Slots -> Only pre-fill half
+    - Committee member's talks
+    - Lectorial rooms
+    - Bring whiteboard or paper on day 1
 
 ## Organisational Matters
 
@@ -32,10 +32,10 @@ It seems by all accounts that an incorporated "scientific" association is the be
 * Get Xero
 * Re-Sign agreements 
 * External advice received to date
- - Anthony M
- - Andy G
- - Siva (Accountant)
- - Prath (Lawyer)
+    - Anthony M
+    - Andy G
+    - Siva (Accountant)
+    - Prath (Lawyer)
 
 ## Actions
 
