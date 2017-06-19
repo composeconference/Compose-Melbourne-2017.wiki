@@ -42,3 +42,4 @@ It seems by all accounts that an incorporated "scientific" association is the be
 * Promote CFP - Lyndon, etc.
 * Update Website - Sarah
 * Promote sponsorship prospectus
+* Verify booking - Andy
