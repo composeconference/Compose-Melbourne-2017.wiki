@@ -1,5 +1,36 @@
 To be mailed out as per: https://trello.com/c/9Omg5dZ3/205-promote-cfp
 
+## Publicity
+
+	MFUG -
+	MHUG
+	Clojure
+	Compose Mailing lists
+	Facebook Event
+	Last Year's eventbrite attendees
+	Scala/ - Ken posted to mailing list
+	Jimmy P
+	PyLadies
+	LUV
+	Reddit - /r/haskell - https://www.reddit.com/r/haskell/comments/6h52x0/compose_conference_melbourne_cfp_open_for/
+	Reddit - /r/clojure
+	Reddit - etc
+	Interstate / NZ
+	Haskell Cafe
+	Haskell Art
+	Feedback on talks from last year (inc CFP)
+	Hackernews
+	Lobsters
+	Reddit CS - https://www.reddit.com/r/compsci/
+	Twitter - Ken
+	Twitter - Lyndon - https://twitter.com/ConSord/status/874815099596230656
+	Twitter - melbfp
+	ML & AI Slack
+	Silverpond Blog - http://silverpond.com.au/2017/06/14/industry-news-compose-melbourne-cfp.html
+	Perth-FP
+	Melbourne Distributed Meetup - https://www.meetup.com/melbourne-distributed/events/240195046/
+
+
 ## Subject
 
 Compose :: Conference, Melbourne, 2017, Call for Presentations update!
