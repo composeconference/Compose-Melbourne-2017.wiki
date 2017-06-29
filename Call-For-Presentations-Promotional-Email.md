@@ -2,7 +2,7 @@ To be mailed out as per: https://trello.com/c/9Omg5dZ3/205-promote-cfp
 
 ## Subject
 
-Compose :: Melbourne, 2017, Call for Presentations Extension
+Compose :: Melbourne, 2017, Call for Presentations Extension - Monday, 10th of July
 
 ## Body
 
