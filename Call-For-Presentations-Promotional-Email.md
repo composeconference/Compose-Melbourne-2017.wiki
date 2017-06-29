@@ -42,7 +42,7 @@ To be mailed out as per: https://trello.com/c/9Omg5dZ3/205-promote-cfp
 
 ## Subject
 
-Compose :: Conference, Melbourne, 2017, Call for Presentations update - {-# LANGUAGE CFP_EXTENSION #-}!
+Compose :: Melbourne, 2017, Call for Presentations Extension
 
 ## Body
 
