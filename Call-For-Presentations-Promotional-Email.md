@@ -1,7 +1,5 @@
 To be mailed out as per: https://trello.com/c/9Omg5dZ3/205-promote-cfp
 
-TODO: Update details from last year
-
 ## Subject
 
 Compose :: Conference, Melbourne, 2017, Call for Presentations update!
@@ -10,23 +8,23 @@ Compose :: Conference, Melbourne, 2017, Call for Presentations update!
 
 (Web version: http://www.composeconference.org/2017-melbourne/cfp/)
 
-# Call for Presentations
+# Compose :: Melbourne Call for Presentations
 
-Compose Melbourne - http://www.composeconference.org/ - is pleased to announce its call for presentations.
+Compose :: Melbourne - http://www.composeconference.org/ - is closing its call for presentations at the end of the month.
 
-Compose Melbourne is a new functional programming conference focused on developing the community and bringing typed functional programming to a wider audience. It is a 2-day event being held in Melbourne, Australia on the 29th and 30th of August 2016. The first day features a single track of presentations followed by a second day of workshops and an unconference. It is the new sister-conference of the NY based Compose Conference.
+Compose :: Melbourne is a functional-programming conference returning for its second year which is focused on developing the community and bringing typed functional-programming to a wider audience. It is a 2-day event being held in Melbourne, Australia on the 28th and 29th of August 2017 at RMIT University. The first day will feature a single track of presentations followed by a second day of workshops and unconference. It is the new sister-conference of the NY based Compose Conference.
 
-Submit your presentation proposal here: https://easychair.org/conferences/?conf=cmc2016
+Submit your presentation proposal here: https://easychair.org/conferences/?conf=cmc20170
 
 
 # Important Dates
 
-- CFP Launch Party - 19th May
-- CFP Opens - 19th May
-- CFP Closes - June 30th
-- Notify Presenters - July 15th
-- Conference Day 1: Presentations - Monday, 29-Aug-2016
-- Conference Day 2: Unconference - Tuesday, 30-Aug-2016
+- CFP Launch Party - May 15, 2017
+- CFP Opens - May 15, 2017
+- CFP Closes - June 30th, 2017
+- Notify Presenters - July 15th, 2017
+- Conference Day 1: Presentations - Monday, 28th August, 2017
+- Conference Day 2: Unconference - Tuesday, 29th August, 2017
 
 
 # Talk and Workshop Submission
