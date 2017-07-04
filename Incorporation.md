@@ -1,3 +1,9 @@
+
+This document is an outline of options and plan for incorporation.
+
+For the most up-to-date Association Details, see []().
+
+
 # Overview
 
 In a nutshell, we want to create a seperate legal entity to hold money
