@@ -4,6 +4,10 @@ Proposed Details, Not currently incorporated.
 
 "Melbourne Functional Programming Association Inc."
 
+## Purpose
+
+Further the cause of computer science and functional programming though fostering local communities, increasing awareness, providing educational opportunities and organising events; including conferences, meet ups and social gatherings.
+
 ## Rules
 
 We are adopting the [Model Rules](https://www.consumer.vic.gov.au/library/forms/clubs-and-not-for-profits/incorporated-associations/model-rules-for-an-incorporated-association.doc)
@@ -15,10 +19,6 @@ as referenced on the Consumer-Affairs-Victoria page
 Initial Secretary: TBC
 Initial committee: Everyone on the current compose committee (- Bernie?)
 Initial members: Everyone on the committee + maybe Noon?
-
-## Purpose
-
-Further the cause of computer science and functional programming though fostering local communities, increasing awareness, providing educational opportunities and organising events; including conferences, meet ups and social gatherings.
 
 ## Non-profit clause
 
