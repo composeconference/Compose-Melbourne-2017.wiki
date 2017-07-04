@@ -10,8 +10,6 @@ We are adopting the [Model Rules](https://www.consumer.vic.gov.au/library/forms/
 as referenced on the Consumer-Affairs-Victoria page
 [Rules for Running and Incorporated Association](https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/running-an-incorporated-association/rules).
 
-https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/running-an-incorporated-association/rules
-
 ## Roles
 
 Initial Secretary: TBC
