@@ -1,7 +1,7 @@
 
 This document is an outline of options and plan for incorporation.
 
-For the most up-to-date Association Details, see []().
+For the most up-to-date Association Details, see [Association Details](/composeconference/Compose-Melbourne-2017/wiki/Association-Details).
 
 
 # Overview
