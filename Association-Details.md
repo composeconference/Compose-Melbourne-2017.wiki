@@ -12,7 +12,11 @@ We aim to further the cause of computer science and functional programming thoug
 
 Our values include:
 
-* TODO
+* Community Focus - We aim to help foster the growth of Functional Programming in Melbourne and unite all interested parties to spark a unified presence and a feeling of camaraderie amongst FP and Theory proponents in this wonderful city!
+* Diversity - We aim to put an emphasis on soliciting a diverse set of community participants!
+* Inclusivity - TODO
+* Software Quality - We aim to develop and share a better understanding of software, programming, and related activities. Our focus on "functional programming" is underscored by this desire.
+
 
 ## Rules
 
