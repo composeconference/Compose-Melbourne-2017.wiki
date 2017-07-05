@@ -17,6 +17,8 @@ Our values include:
 * Inclusivity - Our community is dedicated to creating an inclusive environment for everyone, regardless of race, ethnicity, nationality, religion, color, sex, national origin, age, disability, genetic information, sexual orientation, gender identity, parental status, marital status, and political affiliation as well as gender expression, mental illness, socioeconomic status or background, neuro(a)typicality, physical appearance, body size, computing experience, or clothing. (Adapted From [Clef Code of Conduct via GitHub](https://github.com/clef/handbook/blob/master/Employment%20Policies/Code%20of%20Conduct%20in%20the%20Community.md))
 * Software Quality - We aim to develop and share a better understanding of software, programming, and related activities. Our focus on "functional programming" is underscored by this desire.
 * Partnership - We wish to partner with community groups rather than exclude them!
+* Providing the opportunity for new community members to gain experience through talks, events, and organisation
+* Involving the local Melbourne community rather than focusing disproportionately on large international names
 
 ## Rules
 
