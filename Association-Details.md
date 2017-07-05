@@ -6,7 +6,13 @@ Proposed Details, Not currently incorporated.
 
 ## Purpose
 
-Further the cause of computer science and functional programming though fostering local communities, increasing awareness, providing educational opportunities and organising events; including conferences, meet ups and social gatherings.
+The Melbourne Functional Programming Association Inc. is an enterprise dedicated to providing a convenient umbrella organisation available for the local community to leverage in order to manage the administration of activities in Melbourne that align with our values.
+
+We aim to further the cause of computer science and functional programming though fostering local communities, increasing awareness, providing educational opportunities and organising events; including conferences, meet-ups and social gatherings.
+
+Our values include:
+
+* TODO
 
 ## Rules
 
