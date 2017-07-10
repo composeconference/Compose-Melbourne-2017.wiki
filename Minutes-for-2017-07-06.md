@@ -15,6 +15,7 @@ CFP Review Meeting: Thursday 4pm - Lyndon to Setup
 * Sponsors
 * Laura - Form feedback
 * Filing Association
+* Bernie back in communication with us, should be able to contribute to the CFP review process
 
 ## Actions
 
