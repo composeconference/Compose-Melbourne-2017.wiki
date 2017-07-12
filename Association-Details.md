@@ -4,7 +4,7 @@ Proposed Details, Not currently incorporated.
 
 "Melbourne Functional Programming Association Inc."
 
-## Founding Members
+## Founding Members & Roles
 
 * Lyndon (Chair, Secretary)
 * Ken Scambler (Treasurer)
@@ -34,12 +34,6 @@ Our values include:
 We are adopting the [Model Rules](https://www.consumer.vic.gov.au/library/forms/clubs-and-not-for-profits/incorporated-associations/model-rules-for-an-incorporated-association.doc)
 as referenced on the Consumer-Affairs-Victoria page
 [Rules for Running and Incorporated Association](https://www.consumer.vic.gov.au/clubs-and-fundraising/incorporated-associations/running-an-incorporated-association/rules).
-
-## Roles
-
-Initial Secretary: TBC
-Initial committee: Everyone on the current compose committee (- Bernie?)
-Initial members: Everyone on the committee + maybe Noon?
 
 ## Non-profit clause
 
