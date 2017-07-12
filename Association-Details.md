@@ -4,6 +4,15 @@ Proposed Details, Not currently incorporated.
 
 "Melbourne Functional Programming Association Inc."
 
+## Founding Members
+
+* Lyndon (Chair, Secretary)
+* Ken Scambler (Treasurer)
+* Sharon Holliday
+* Andy Kitchen
+* Sarah Lynch
+* Les Kitchen
+
 ## Purpose
 
 The Melbourne Functional Programming Association Inc. is an enterprise dedicated to providing a convenient umbrella organisation available for the local community to leverage in order to manage the administration of activities in Melbourne that align with our values.
