@@ -4,6 +4,17 @@ Proposed Details, Not currently incorporated.
 
 "Melbourne Functional Programming Association Inc."
 
+## Registration Details
+
+MELBOURNE FUNCTIONAL PROGRAMMING ASSOCIATION INC.
+
+    Register number                     A0100082W
+    Date registered                     14 July 2017
+    Last annual statement lodged        -
+    Secretary                           Lyndon Maydwell
+    Registered address                  Level 2, 382 Little Collins Street, Melbourne VIC 3000
+
+
 ## Founding Members & Roles
 
 * Lyndon (Chair, Secretary)
