@@ -14,6 +14,17 @@ MELBOURNE FUNCTIONAL PROGRAMMING ASSOCIATION INC.
     Secretary                           Lyndon Maydwell
     Registered address                  Level 2, 382 Little Collins Street, Melbourne VIC 3000
 
+## Remaining work to Complete
+
+* Make membership/roles official
+* Get ABN/ACN
+* Get Bank Account
+* Get Xero
+* Update Eventbrite
+* Update Agreements
+* Vest Past Earnings
+
+
 ## Founding Members & Roles
 
 * Lyndon (Chair, Secretary)
