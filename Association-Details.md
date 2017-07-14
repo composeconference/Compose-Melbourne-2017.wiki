@@ -23,7 +23,7 @@ MELBOURNE FUNCTIONAL PROGRAMMING ASSOCIATION INC.
 * Update Eventbrite
 * Update Agreements
 * Vest Past Earnings
-
+* Self Asses for Tax-Exempt Status (as [Scientific Organisation](https://www.ato.gov.au/Non-profit/your-organisation/do-you-have-to-pay-income-tax-/types-of-income-tax-exempt-organisations/scientific-organisations/))
 
 ## Founding Members & Roles
 
