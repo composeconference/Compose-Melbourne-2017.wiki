@@ -17,7 +17,7 @@
 | 3:00pm | Luke Stephenson | "Reactive Streams for REA feeders" (Intermediate, Scala) |
 | 3:30pm | Huw Campbell | "Grenade - Dependently Typed Neural Networks in Haskell" (Advanced, Haskell) |
 | 4pm |  | Break |
-| 4:15pm | Juriaan Hage & Alejandro Serrano - "Domain-Specific Type Error Diagnosis in GHC" (Advanced, Haskell)
+| 4:15pm | Juriaan Hage & Alejandro Serrano | "Domain-Specific Type Error Diagnosis in GHC" (Advanced, Haskell) |
 | 4:45pm | TBA | TBA | 
 | 5:15pm | TBA | TBA | 
 | 5:45pm |  |  Closing Comment |
