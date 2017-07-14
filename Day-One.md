@@ -8,14 +8,14 @@
 * 11am - Rahul Trikha - "From JavaScript to PureScript (Journey into the Land of FP)" (Beginner, Purescript)
 * 11:30am - George Wilson - "Type Class: The Ultimate Ad Hoc" (Beginner, Haskell/Scala/Theory)
 * 12pm - Lunch
-* 1pm - 
-* 1:30pm - 
-* 2pm - 
+* 1pm - Justin Bedo - "BioShake: a Haskell EDSL for bioinformatics pipelines" (Intermediate, Haskell)
+* 1:30pm - Tony Morris - "FP in Aviation" (Intermediate, Haskell)
+* 2pm - Ronen Narkis - "Re-ops, a Functional Live-Infrastructure as Code" (Intermediate, Clojure)
 * 2:30pm - Break
-* 3:00pm - 
-* 3:30pm - 
+* 3:00pm - Luke Stephenson - "Reactive Streams for REA feeders" (Intermediate, Scala)
+* 3:30pm - Huw Campbell - "Grenade - Dependently Typed Neural Networks in Haskell" (Advanced, Haskell)
 * 4pm - Break
-* 4:15pm - 
+* 4:15pm - Juriaan Hage & Alejandro Serrano - "Domain-Specific Type Error Diagnosis in GHC" (Advanced, Haskell)
 * 4:45pm - 
 * 5:15pm - 
 * 5:45pm - Closing Comment
