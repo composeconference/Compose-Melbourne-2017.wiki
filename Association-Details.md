@@ -12,6 +12,7 @@ Proposed Details, Not currently incorporated.
 * Andy Kitchen
 * Sarah Lynch
 * Les Kitchen
+* Noon Silk
 
 ## Purpose
 
