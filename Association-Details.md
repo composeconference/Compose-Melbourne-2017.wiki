@@ -22,7 +22,6 @@ MELBOURNE FUNCTIONAL PROGRAMMING ASSOCIATION INC.
 ## Remaining work to Complete
 
 * Make membership/roles official
-* Get ABN/ACN
 * Get Bank Account
 * Get Xero
 * Update Eventbrite
