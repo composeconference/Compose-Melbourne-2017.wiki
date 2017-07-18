@@ -1,4 +1,5 @@
-Proposed Details, Not currently incorporated.
+Details for the Organising Association for Compose :: Melbourne.
+
 
 ## Name
 
