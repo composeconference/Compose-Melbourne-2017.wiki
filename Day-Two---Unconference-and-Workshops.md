@@ -1,1 +1,6 @@
-* Workshop: Basic Haskell web service workshop - Khan Thompson
+
+Information for Day Two of Compose :: Melbourne 2017
+
+## Workshops
+
+* Workshop: Basic Haskell web service workshop - Khan Thompson <khanage@gmail.com>
