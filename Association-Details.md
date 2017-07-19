@@ -22,10 +22,9 @@ MELBOURNE FUNCTIONAL PROGRAMMING ASSOCIATION INC.
 
 ## Remaining work to Complete
 
-* Make membership/roles official
-* Get Bank Account
-* Get Xero
-* Update Eventbrite
+* Make membership/roles official via meeting with minutes - Scheduled Thursday
+* Get Bank Account - In Progress
+* Get Xero - In Progress (with accountant)
 * Update Agreements
 * Vest Past Earnings
 * Self Asses for Tax-Exempt Status (as [Scientific Organisation](https://www.ato.gov.au/Non-profit/your-organisation/do-you-have-to-pay-income-tax-/types-of-income-tax-exempt-organisations/scientific-organisations/))
