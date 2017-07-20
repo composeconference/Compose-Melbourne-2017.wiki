@@ -81,3 +81,4 @@ Resolution passed!
 * Items to bring: Bell, Tables
 * Prepare opening and closing remarks
 * Finalise creation of bank account
+* Pay Sarah for Drinks Tab
