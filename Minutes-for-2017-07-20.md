@@ -2,7 +2,7 @@
 
 * Absent: Les Kitchen, Bernie Pope
 * Present:
-    - Ken Scambler
+    - Kenneth Andrew Scambler
     - Sarah Lynch (Via Video Link)
     - Lyndon Maydwell
     - Andy Kitchen
@@ -14,7 +14,7 @@
 Members (with roles):
 
 * Lyndon Maydwell (Chair, Secretary)
-* Kenneth Scambler (Treasurer)
+* Kenneth Andrew Scambler (Treasurer)
 * Sarah Lynch
 * Andy Kitchen
 * Les Kitchen
