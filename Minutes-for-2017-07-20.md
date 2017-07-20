@@ -1,7 +1,13 @@
 ## Attendance
 
-* Present: Ken Scambler, Sarah Lynch, Lyndon Maydwell, Andy Kitchen, Sharon Holliday
 * Absent: Les Kitchen, Bernie Pope
+* Present:
+    - Ken Scambler
+    - Sarah Lynch (Via Video Link)
+    - Lyndon Maydwell
+    - Andy Kitchen
+    - Sharon Holliday
+    - Noon Silk (Via Video Link)
 
 ## Noting Members and Roles for Melbourne Functional Programming Association Inc.
 
@@ -47,11 +53,9 @@ Resolution passed!
 * Invited Speakers
 * Feedback for Submissions
 * Ken to Sign Bank Documents
-* Attendance
 * Progress Items
 * Sponsorship
 * Beer?
-* Video Link
 * Promotion of Ticket Sales
 * Andrew S to bring own sound-system for Keynote
 * Les K back in Melbourne on Monday
@@ -67,7 +71,7 @@ Resolution passed!
 
 ## Actions
 
-* Update Ronen on Financial assistance for flights/accomodation, etc.
+* Update Ronen Narkis on Financial assistance for flights/accomodation, etc.
 * Ken will attend meetings online for the next 3 weeks
 * "Prior Knowledge Scale" Star rating for talks
     - Other Ideas: "Deep-Dive", "Accessible", Chilli Ratings for talk "Spiciness"
@@ -75,3 +79,4 @@ Resolution passed!
 * Confirm 45-Minute slot for Keynote with Andrew S
 * Items to bring: Bell, Tables
 * Prepare opening and closing remarks
+* Finalise creation of bank account
