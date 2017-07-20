@@ -44,7 +44,7 @@ MELBOURNE FUNCTIONAL PROGRAMMING ASSOCIATION INC.
 The Melbourne Functional Programming Association Inc. is dedicated to furthering the cause of computer science and functional programming though fostering local communities, increasing awareness, providing educational opportunities and organising events; including conferences, meet-ups and social gatherings.
 
 
-Our values include (To Be Passed as a Resolution After Incorporation):
+Our values include ([Passed as a Resolution 20/07/2017](https://github.com/composeconference/Compose-Melbourne-2017/wiki/Minutes-for-2017-07-20)):
 
 * Community Focus - We aim to help foster the growth of Functional Programming in Melbourne and unite all interested parties to spark a unified presence and a feeling of camaraderie amongst FP and Theory proponents in Melbourne
 * Diversity - We aim to put an emphasis on soliciting a diverse set of community participants!
