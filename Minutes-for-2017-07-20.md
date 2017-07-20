@@ -19,6 +19,7 @@ Members (with roles):
 * Andy Kitchen
 * Les Kitchen
 * Sharon Holliday
+* Noon Silk
 
 Noted as previously discussed and voted on by committee.
 
