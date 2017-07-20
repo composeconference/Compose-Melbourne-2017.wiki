@@ -1,3 +1,10 @@
+Dual Minutes for Compose :: Melbourne Committee, and Members of the Melbourne Functional Programming Association Inc.
+
+Held on 20/07/2017 at Silverpond Pty Ltd.
+
+Chaired by Lyndon Maydwell - Committee and Association Chair.
+
+
 ## Attendance
 
 * Absent: Les Kitchen, Bernie Pope
