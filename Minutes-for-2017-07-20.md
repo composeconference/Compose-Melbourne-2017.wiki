@@ -14,7 +14,12 @@ Members (with roles):
 * Les Kitchen
 * Sharon Holliday
 
+Noted as previously discussed and voted on by committee.
+
+
 ## Resolution: Accept [Values List](https://github.com/composeconference/Compose-Melbourne-2017/wiki/Association-Details)
+
+Values:
 
 * Community Focus - We aim to help foster the growth of Functional Programming in Melbourne and unite all interested parties to spark a unified presence and a feeling of camaraderie amongst FP and Theory proponents in Melbourne
 * Diversity - We aim to put an emphasis on soliciting a diverse set of community participants!
@@ -39,5 +44,34 @@ Resolution passed!
 
 ## Notes
 
+* Invited Speakers
+* Feedback for Submissions
+* Ken to Sign Bank Documents
+* Attendance
+* Progress Items
+* Sponsorship
+* Beer?
+* Video Link
+* Promotion of Ticket Sales
+* Andrew S to bring own sound-system for Keynote
+* Les K back in Melbourne on Monday
+* List full names on Wiki
+* Swag Ideas
+    - Notepads
+    - Tshirts (Mens/Womens) (High Quality limited supply)
+    - Small-Sized Stickers
+    - Bags
+    - Keyrings
+    - Water-Bottles
+* Volunteers
+
 ## Actions
 
+* Update Ronen on Financial assistance for flights/accomodation, etc.
+* Ken will attend meetings online for the next 3 weeks
+* "Prior Knowledge Scale" Star rating for talks
+    - Other Ideas: "Deep-Dive", "Accessible", Chilli Ratings for talk "Spiciness"
+* Confirm Euro Speakers
+* Confirm 45-Minute slot for Keynote with Andrew S
+* Items to bring: Bell, Tables
+* Prepare opening and closing remarks
