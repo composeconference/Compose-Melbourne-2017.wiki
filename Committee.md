@@ -1,7 +1,6 @@
 # The Compose-Melbourne Committee (2017)
 
 Compose :: Melbourne Committee Members
-==
 
 - [Lyndon Maydwell](https://github.com/sordina) (Chair)
 - [Andy Kitchen](https://github.com/andykitchen)
@@ -11,4 +10,4 @@ Compose :: Melbourne Committee Members
 - Bernie Pope
 - Sharon Holliday
 
-Administered by the ["Melbourne Functional Programming Association Inc."](https://github.com/composeconference/Compose-Melbourne-2017/wiki/Association-Details)
+Compose :: Melbourne is administered by the ["Melbourne Functional Programming Association Inc."](https://github.com/composeconference/Compose-Melbourne-2017/wiki/Association-Details)
