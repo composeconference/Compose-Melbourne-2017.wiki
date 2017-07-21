@@ -9,11 +9,11 @@ Details for the Organising Association for Compose :: Melbourne.
 
 MELBOURNE FUNCTIONAL PROGRAMMING ASSOCIATION INC.
 
-    Register number                     A0100082W
-    Date registered                     14 July 2017
-    Last annual statement lodged        -
-    Secretary                           Lyndon Maydwell
-    Registered address                  Level 2, 382 Little Collins Street, Melbourne VIC 3000
+    Register number                 A0100082W
+    Date registered                 14 July 2017
+    Last annual statement lodged    -
+    Secretary                       Lyndon Maydwell
+    Registered address              Level 2, 382 Little Collins Street, Melbourne VIC 3000
 
 ## ABN Registration Details
 
