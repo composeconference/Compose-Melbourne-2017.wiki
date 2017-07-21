@@ -26,7 +26,7 @@ MELBOURNE FUNCTIONAL PROGRAMMING ASSOCIATION INC.
 * Get Xero - In Progress (with accountant)
 * Update Agreements
 * Vest Past Earnings
-* Self Asses for Tax-Exempt Status (as [Scientific Organisation](https://www.ato.gov.au/Non-profit/your-organisation/do-you-have-to-pay-income-tax-/types-of-income-tax-exempt-organisations/scientific-organisations/))
+* Self Asses for Tax-Exempt Status (as [Scientific Organisation](https://www.ato.gov.au/Non-profit/your-organisation/do-you-have-to-pay-income-tax-/types-of-income-tax-exempt-organisations/scientific-organisations/)) according to the [Guide to Deductible Gift Recipient Status](https://www.nfplaw.org.au/sites/default/files/media/Guide_to_Deductible_Gift_Recipient_Status_Cth.pdf).
 
 ## Founding Members & Roles
 
