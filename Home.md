@@ -4,10 +4,10 @@ Links:
 
 * [Compose Homepage](http://www.composeconference.org/)
 * [Compose Melbourne 2017 Page](http://www.composeconference.org/2017-melbourne/)
-* [Wiki](https://github.com/composeconference/Compose-Melbourne-2017/wiki)
-* [Compose :: Melbourne 2016](https://github.com/composeconference/Compose-Melbourne)
-* [Compose :: Melbourne 2017 Trello Home](https://trello.com/b/t7lUePlc/compose-melbourne-2017)
-* [Compose :: Melbourne 2017 Trello Sponsors](https://trello.com/b/8JrzK6JT/sponsors-2017)
+* [Compose Melbourne 2017 Wiki](https://github.com/composeconference/Compose-Melbourne-2017/wiki)
+* [Compose Melbourne 2016](https://github.com/composeconference/Compose-Melbourne)
+* [Compose Melbourne 2017 Trello Home](https://trello.com/b/t7lUePlc/compose-melbourne-2017)
+* [Compose Melbourne 2017 Trello Sponsors](https://trello.com/b/8JrzK6JT/sponsors-2017)
 
 Mailing Lists (Google Groups):
 
