@@ -22,7 +22,6 @@ MELBOURNE FUNCTIONAL PROGRAMMING ASSOCIATION INC.
 
 ## Remaining work to Complete
 
-* Get Bank Account - In Progress
 * Get Xero - In Progress (with accountant)
 * Update Agreements
 * Vest Past Earnings
