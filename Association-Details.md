@@ -20,12 +20,15 @@ MELBOURNE FUNCTIONAL PROGRAMMING ASSOCIATION INC.
     ABN: 24351855390
     Active from 17/07/2017
 
+## Self Assessed for Tax-Exempt Status
+
+As [Scientific Organisation](https://www.ato.gov.au/Non-profit/your-organisation/do-you-have-to-pay-income-tax-/types-of-income-tax-exempt-organisations/scientific-organisations/)) according to the [Guide to Deductible Gift Recipient Status](https://www.nfplaw.org.au/sites/default/files/media/Guide_to_Deductible_Gift_Recipient_Status_Cth.pdf).
+
+
 ## Remaining work to Complete
 
-* Get Xero - In Progress (with accountant)
 * Update Agreements
 * Vest Past Earnings
-* Self Asses for Tax-Exempt Status (as [Scientific Organisation](https://www.ato.gov.au/Non-profit/your-organisation/do-you-have-to-pay-income-tax-/types-of-income-tax-exempt-organisations/scientific-organisations/)) according to the [Guide to Deductible Gift Recipient Status](https://www.nfplaw.org.au/sites/default/files/media/Guide_to_Deductible_Gift_Recipient_Status_Cth.pdf).
 
 ## Founding Members & Roles
 
