@@ -15,7 +15,7 @@
 
 -->
 
-Tax-Note: Amounts listed are GST *exclusive* _(clarified 01/08/2017)_
+Tax-Note: Amounts listed are GST **exclusive** _(clarified 01/08/2017)_
 
 
 ### Tier 1 Sponsor - $10,000
