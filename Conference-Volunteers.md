@@ -14,4 +14,4 @@ The current volunteer list is:
 * Sutina Wipawiwat
 * TODO
 
-Pre-Approved volunteers tracked on [Trello](https://trello.com/c/m8yrglk8)
+Pre-Approved volunteers tracked on [Trello](https://trello.com/c/m8yrglk8/241-volunteers)
