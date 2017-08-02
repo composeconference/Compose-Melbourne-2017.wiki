@@ -10,7 +10,8 @@ In return they will get:
 
 The current volunteer list is:
 
-* TODO
+* Shyam Nath
 * Sutina Wipawiwat
+* TODO
 
 Pre-Approved volunteers tracked on [Trello](https://trello.com/c/m8yrglk8)
