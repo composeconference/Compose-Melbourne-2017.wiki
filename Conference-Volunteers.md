@@ -11,5 +11,6 @@ In return they will get:
 The current volunteer list is:
 
 * TODO
+* Sutina Wipawiwat <wsutina@gmail.com>
 
 Pre-Approved volunteers tracked on [Trello](https://trello.com/c/m8yrglk8)
