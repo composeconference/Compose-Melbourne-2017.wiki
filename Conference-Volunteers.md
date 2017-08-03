@@ -6,6 +6,7 @@ We need some volunteers to help out with the following activities:
 In return they will get:
 
 * Props
+* Free-Ticket
 * TODO
 
 The current volunteer list is:
