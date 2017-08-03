@@ -21,7 +21,7 @@ The conference is going to be focused around typed-functional-programming and ap
 I've heard that $COMPANY has begun using $FUNCTIONAL_LANGUAGE in anger recently and is doing some interesting things in this space. As such, I've included $COMPANY on Compose-Melbourne's "potential sponsors" Trello board. I've spoken with $PERSON briefly about the prospect of $COMPANY being interested in joining our sponsors to help us put on a great event, and he seems to think that it's definitely a possibility.
 
 You can see our sponsorship prospectus here:
-https://github.com/composeconference/Compose-Melbourne/wiki/Sponsorship-Tiers.
+https://github.com/composeconference/Compose-Melbourne-2017/wiki/Sponsorship-Tiers.
 
 If this interests you, then let's have a chat - coffee, or Google-Hangouts, or even just exchange further email.
 
