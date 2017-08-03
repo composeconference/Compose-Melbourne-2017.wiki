@@ -1,6 +1,10 @@
 We need some volunteers to help out with the following activities:
 
 * Reception
+* Setup
+* Pack-Up
+* Catering-Support
+* Direction of Attendees
 * TODO
 
 In return they will get:
