@@ -9,6 +9,8 @@ The current volunteer list is:
 * Shaun Whitely
 * TODO
 
+Activities:
+
 * Reception
 * Setup
 * Pack-Up
