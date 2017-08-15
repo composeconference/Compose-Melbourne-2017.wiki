@@ -5,10 +5,10 @@ Past Expenses
 
 Upcoming Expenses
 
-* Videography
-* Insurance
+* Videography - $5K
+* Catering - $5K
+* Insurance - $300
 * Tshirts
 * Bags
 * Other Swag (Break Down)
-* Catering
 * Stickers / Flyers
