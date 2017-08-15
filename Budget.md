@@ -1,3 +1,6 @@
+See "Compose :: Melbourne 2017 Budget Planning" Google Sheet.
+
+
 Past Expenses
 
 * Drinks for CFP Launch Party
