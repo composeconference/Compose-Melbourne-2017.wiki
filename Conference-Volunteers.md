@@ -22,6 +22,7 @@ In return they will get:
 
 * Props
 * Free-Ticket
+* T-Shirt
 * TODO
 
 Pre-Approved volunteers tracked on [Trello](https://trello.com/c/m8yrglk8/241-volunteers)
