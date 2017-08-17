@@ -1,4 +1,7 @@
-We need some volunteers to help out with the following activities:
+Compose :: Melbourne 2017 Volunteers
+
+* [Compose Melbourne Volunteers](https://groups.google.com/forum/#!forum/composemel-volunteers) - [composemel-volunteers@googlegroups.com](mailto:composemel-volunteers@googlegroups.com)
+
 
 The current volunteer list is:
 
