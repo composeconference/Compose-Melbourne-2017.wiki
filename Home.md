@@ -14,3 +14,4 @@ Mailing Lists (Google Groups):
 * [Compose Melbourne](https://groups.google.com/forum/#!forum/composemel) - [composemel@googlegroups.com](mailto:composemel@googlegroups.com)
 * [Compose Melbourne Admin](https://groups.google.com/forum/#!forum/composemel-admin) - [composemel-admin@googlegroups.com](mailto:composemel-admin@googlegroups.com)
 * [Compose Melbourne Advisory Board](https://groups.google.com/forum/#!forum/composemel-ab) - [composemel-ab@googlegroups.com](mailto:composemel-ab@googlegroups.com)
+* [Compose Melbourne Volunteers](https://groups.google.com/forum/#!forum/composemel-volunteers) - [composemel-volunteers@googlegroups.com](mailto:composemel-volunteers@googlegroups.com)
