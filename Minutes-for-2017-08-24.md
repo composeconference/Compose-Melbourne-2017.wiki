@@ -8,8 +8,8 @@ Next Activity: Compose :: Melbourne Day-One on 28th August!!!!!
 
 ## Attendance
 
-Present: Les, Sharon, Lyndon, Ken
-Absent: Bernie, Sarah, Andy
+* Present: Les, Sharon, Lyndon, Ken
+* Absent: Bernie, Sarah, Andy
 
 ## Notes
 
