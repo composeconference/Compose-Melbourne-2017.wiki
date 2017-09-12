@@ -22,7 +22,7 @@ Discussion Items:
      - Ask for slides in addition to feedback
      - Different feedback for successful and passed-on speakers
      - Don't send our hopes to successful speakers as that could be annoying!
-* Surveys for speakers, attendees and volunteers
+* Surveys for speakers, attendees and volunteers - Possibly Ken to Action?
      - Does Noon have info on what we did last year?
 * MFPAI Activities
      - Demuddle compose and mfpai
@@ -50,7 +50,7 @@ Discussion Items:
 * Thank Volunteers
      - Make sure we give a tshirt to the volunteer who didn't get theirs
      - Hanging on to Bernie's still
-* Video
+* Video - Lyndon to Action
      - Get another frame example of someone who's not Rahul
      - Mention Melbourne and Date in the branding
      - Emphasise the need to make the slide content bigger
